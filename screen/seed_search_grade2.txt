@@ -1,0 +1,2 @@
+best |correlation| over 300000 seeds x 3 positions: 0.8605 (seed 29891, position 2)
+a column generated as mean + sd * draw would give 1.0000
