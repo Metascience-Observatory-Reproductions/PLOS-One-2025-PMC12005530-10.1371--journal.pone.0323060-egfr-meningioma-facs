@@ -29,6 +29,8 @@ The sheet has one row per patient (S.No 1-56, age, sex, grade label) with the pe
 ## Finding
 
 ```python
+import numpy as np
+
 np.random.seed(42)
 z = np.random.randn(34)                                   # draws 0-33
 grade1 = 28.1671 + 8.3837 * (z - z.mean()) / z.std()      # population SD; rows 4-37 of column E
